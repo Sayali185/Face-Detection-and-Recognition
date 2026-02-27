@@ -1,0 +1,67 @@
+
+[2026-02-27 00:27:43] You: hii
+[2026-02-27 00:27:43] Bot: Hello! 👋 How can I assist you today?
+[2026-02-27 00:34:36] You: python -u "d:\Syntecxhub\Simple Rule Based Chatbot\Chatbot.py"
+[2026-02-27 00:34:36] Bot: Python is a high-level programming language known for its simple syntax and readability. It is widely used in web development, artificial intelligence, data science, and automation.
+[2026-02-27 00:34:51] You: hii
+[2026-02-27 00:34:51] Bot: Hello! 👋 How can I assist you today?
+[2026-02-27 00:34:59] You: hello
+[2026-02-27 00:34:59] Bot: Hello! 👋 How can I assist you today?
+[2026-02-27 00:35:05] You: how are you
+[2026-02-27 00:35:05] Bot: I'm functioning perfectly and ready to help you! 😊
+[2026-02-27 00:41:58] You: hello
+[2026-02-27 00:41:58] Bot: Hello! How can I assist you today?
+[2026-02-27 22:42:29] You: hello
+[2026-02-27 22:42:29] Bot: Hello! How can I assist you today?
+[2026-02-27 22:42:35] You: how are you
+[2026-02-27 22:42:35] Bot: I'm functioning perfectly and ready to help you.
+[2026-02-27 22:44:49] You: hello
+[2026-02-27 22:44:49] Bot: Hello! How can I assist you today?
+[2026-02-27 22:45:10] You: how are you
+[2026-02-27 22:45:10] Bot: I'm functioning perfectly and ready to help you.
+[2026-02-27 22:50:42] You: hello
+[2026-02-27 22:50:42] Bot: Hello! How can I assist you today?
+[2026-02-27 22:50:53] You: how are you
+[2026-02-27 22:50:53] Bot: I'm functioning perfectly and ready to help you.
+[2026-02-27 22:54:28] You: hello
+[2026-02-27 22:54:28] Bot: Hello! How can I assist you today?
+[2026-02-27 22:55:08] You: hello
+[2026-02-27 22:55:08] Bot: Hello! How can I assist you today?
+[2026-02-27 22:55:42] You: hrllo
+[2026-02-27 22:55:42] Bot: I'm not sure about that yet, but I'm still learning. Try asking a different technical question.
+[2026-02-27 22:55:47] You: hello
+[2026-02-27 22:55:47] Bot: Hello! How can I assist you today?
+[2026-02-27 22:56:00] You: how are you
+[2026-02-27 22:56:00] Bot: I'm functioning perfectly and ready to help you.
+[2026-02-27 22:56:04] You: ai
+[2026-02-27 22:56:04] Bot: Artificial Intelligence is a field of computer science that focuses on building systems capable of performing tasks that normally require human intelligence, such as learning and reasoning.
+[2026-02-27 22:56:11] You: db
+[2026-02-27 22:56:11] Bot: A database is an organized collection of data that can be stored, accessed, and managed electronically.
+[2026-02-27 22:56:17] You: blockchain
+[2026-02-27 22:56:17] Bot: Artificial Intelligence is a field of computer science that focuses on building systems capable of performing tasks that normally require human intelligence, such as learning and reasoning.
+[2026-02-27 23:02:07] You: hiii
+[2026-02-27 23:02:07] Bot: I'm not sure about that yet, but I'm still learning. Try asking a different technical question.
+[2026-02-27 23:02:09] You: hi
+[2026-02-27 23:02:09] Bot: Hello! How can I assist you today?
+[2026-02-27 23:02:11] You: hii
+[2026-02-27 23:02:11] Bot: I'm not sure about that yet, but I'm still learning. Try asking a different technical question.
+[2026-02-27 23:02:14] You: hello
+[2026-02-27 23:02:14] Bot: Hello! How can I assist you today?
+[2026-02-27 23:02:32] You: artifical intelligence
+[2026-02-27 23:02:32] Bot: I'm not sure about that yet, but I'm still learning. Try asking a different technical question.
+[2026-02-27 23:02:34] You: ai
+[2026-02-27 23:02:34] Bot: Artificial Intelligence is a field of computer science that focuses on building systems capable of performing tasks that normally require human intelligence, such as learning and reasoning.
+[2026-02-27 23:02:54] You: Artificial Intelligence
+[2026-02-27 23:02:54] Bot: Artificial Intelligence is a field of computer science that focuses on building systems capable of performing tasks that normally require human intelligence, such as learning and reasoning.
+[2026-02-27 23:03:05] You: artificial Intelligence
+[2026-02-27 23:03:05] Bot: Artificial Intelligence is a field of computer science that focuses on building systems capable of performing tasks that normally require human intelligence, such as learning and reasoning.
+[2026-02-27 23:03:17] You: db
+[2026-02-27 23:03:17] Bot: A database is an organized collection of data that can be stored, accessed, and managed electronically.
+[2026-02-27 23:03:51] You: how are you
+[2026-02-27 23:03:51] Bot: I'm functioning perfectly and ready to help you.
+[2026-02-27 23:04:01] You: help
+[2026-02-27 23:04:01] Bot: I can explain topics like Python, artificial intelligence, machine learning, databases, cybersecurity, and more. Just ask your question.
+[2026-02-27 23:04:31] You: hii
+[2026-02-27 23:04:31] Bot: I'm not sure about that yet, but I'm still learning. Try asking a different technical question.
+[2026-02-27 23:04:38] You: hii
+[2026-02-27 23:04:38] Bot: I'm not sure about that yet, but I'm still learning. Try asking a different technical question.
